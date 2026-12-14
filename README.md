@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Roman! 👋
 
-<!--
-**RinFalls/RinFalls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **UI/UX Designer** based in **Irkutsk, Russia**. I’m passionate about creating intuitive, user-centered digital products that blend aesthetics with functionality. My work focuses on clean typography, structured design systems, and seamless user journeys.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I bridge the gap between design and development. Here is what I work with:
+
+### Design & Prototyping
+- **Figma** (Advanced: Auto Layout, Components, Variables)
+- **Adobe Creative Suite** (Photoshop, Illustrator, InDesign)
+- **Blender** (Basic 3D modeling for product visualization)
+
+### Frontend Basics (for better dev-handoff)
+- HTML5 / CSS3 / SCSS
+- JavaScript (ES6+)
+- React.js (Basic understanding of component structure)
+- Tailwind CSS
+
+### Collaboration & Workflow
+- Git / GitHub
+- Notion / Jira
+- Zeplin / Avocode
+
+---
+*Thanks for visiting my profile! Feel free to check out my designs or reach out for collaboration.*
